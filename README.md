@@ -114,3 +114,10 @@ The models are compared using both accuracy and cross-validation to get a more s
 
 *Conclusion:*
 This project helped me understand how machine learning can be applied beyond just model training. It combines prediction with a practical output, making it more useful than a typical ML demo.
+
+
+
+*Author:*
+Tulsi Khatri
+BTech Student | Aspiring AI-ML Engineer
+
